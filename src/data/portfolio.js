@@ -110,7 +110,7 @@ export const experience = [
     role:    'Software Engineer',
     company: 'Thy Web Development Inc.',
     period:  '2023 – 2026',
-    tags:    ['Web Development', 'UI/UX Design', 'Client Communication'],
+    tags:    ['Web Development', 'UI/UX Design', 'App Reverse Engineering', 'Database Management'],
     desc:    'Designing and developing custom websites for individual, small and Enterprise Businesses, focusing on responsive design and user experience.',
     image: '/images/locations/bacolod.png',
   },
